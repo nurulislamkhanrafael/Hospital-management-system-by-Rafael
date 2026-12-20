@@ -1,6 +1,6 @@
 
 # Hospital Management
-https://github.com/nurulislamkhanrafael
+Developed by Nurul Islam Khan
 ---
 ## screenshots
 ### Homepage
