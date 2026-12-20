@@ -1,6 +1,6 @@
 
 # Hospital Management
-Developed by Nurul Islam Khan
+
 ---
 ## screenshots
 ### Homepage
